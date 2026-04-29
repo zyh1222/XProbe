@@ -1,0 +1,15 @@
+[Analyze] analyze_prompt start
+[Analyze] generation start max_new_tokens=500 prompt_chars=441 do_sample=False max_time=50.0
+[Analyze] generation done in 55.63s reply_chars=44 reply_tokens=11
+[Analyze] analyze_messages: tokenize template start
+[Analyze] analyze_messages: tokenize done tokens=170 in 0.06s
+[Analyze] analyze_messages: hidden states start
+[Analyze] analyze_messages: hidden states done in 4.53s
+[Analyze] analyze_messages: decode done in 0.00s
+[Analyze] analyze_messages: projection done in 0.01s
+[Analyze] analyze_messages: total 4.61s
+[Analyze] post-generation message analysis done in 4.61s
+[Analyze] analyze_with_generation total 60.27s
+[Analyze] prompt/reply split start
+[Analyze] prompt/reply split done in 0.00s tokens=154
+[Analyze] analyze_prompt done in 60.28s

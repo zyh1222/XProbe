@@ -1,0 +1,39 @@
+{
+  "config": {
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "layer_ratio": 0.66,
+    "min_token_index": 50,
+    "stories_per_topic": 1,
+    "max_new_tokens": 24,
+    "neutral_samples": 1,
+    "neutral_variance_ratio": 0.5,
+    "emotions": [
+      "happy",
+      "calm",
+      "loving",
+      "proud",
+      "inspired",
+      "sad",
+      "afraid",
+      "angry",
+      "desperate",
+      "guilty",
+      "nervous",
+      "surprised"
+    ],
+    "topics": [
+      "Someone receives unexpected career feedback",
+      "A family discusses a difficult decision",
+      "A person learns surprising news about a friend",
+      "A student faces an important deadline",
+      "A neighbor asks for help with a conflict",
+      "Someone gets a message from the past",
+      "A team must choose between two risky plans",
+      "A person reflects on a meaningful relationship"
+    ],
+    "output_npz": "outputs/_smoke_vectors.npz",
+    "output_meta": "outputs/_smoke_vectors.meta.json"
+  },
+  "resolved_layer_idx": 23,
+  "neutral_pca_components": 1
+}

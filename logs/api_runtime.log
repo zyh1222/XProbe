@@ -1,0 +1,4 @@
+[API 01:24:36] analyze start chars=441 objective=higher_correctness max_new_tokens=500 include_rewrites=False do_sample=False max_time=50.0
+[API 01:24:50] analyzer ready in 14.15s
+[API 01:25:51] main analysis done in 60.28s
+[API 01:25:51] analyze done total=74.45s
